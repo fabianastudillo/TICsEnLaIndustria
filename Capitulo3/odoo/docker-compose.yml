@@ -5,7 +5,7 @@ services:
     image: postgres:13
     environment:
       - POSTGRES_USER=odoo
-      - POSTGRES_PASSWORD=odoo
+      - POSTGRES_PASSWORD=changeme
       - POSTGRES_DB=postgres
     volumes:
       - odoo-postgresql:/var/lib/postgresql/data
@@ -19,7 +19,7 @@ services:
     environment:
       - HOST=db
       - USER=odoo
-      - PASSWORD=odoo
+      - PASSWORD=changeme
       - DB_NAME=odoo
     volumes:
       - odoo-web-data:/var/lib/odoo
